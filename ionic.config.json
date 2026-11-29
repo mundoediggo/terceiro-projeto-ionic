@@ -1,0 +1,7 @@
+{
+  "name": "App-Calendario",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
