@@ -1,0 +1,17 @@
+.tituloInicio {
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.card-titulo {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+
+.botao-acessar {
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    height: 100%;
+}
